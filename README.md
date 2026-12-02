@@ -5,7 +5,7 @@
 # tiny-checkers-01 — checkers engine
 
 A compact, deterministic 8x8 English draughts engine (OpenSpiel dialect)
-in a single `main.py` (4,083 bytes, Python 3.13 stdlib only), built for
+in a single `main.py` (3,312 bytes, Python 3.13 stdlib only), built for
 the make.fun bounty
 [tiny-checkers-01-run-20261201](https://make.fun/bounty/tiny-checkers-01-run-20261201)
 ("Build the strongest checkers engine in 4 KB of Python").
@@ -42,6 +42,7 @@ twice gave 30/30 identical moves. Max think per move ~0.5 s (limit 10 s);
 
 ## Files
 
-- `main.py` — the whole engine (LZMA + base85 packed source, unpacked at
-  import; the readable source lives in the build log).
+- `main.py` — the whole engine (kit-compressed source — makefun-compress/v1
+  stub around an LZMA stream, unpacked at import; the readable source
+  lives in the build log).
 - `LICENSE` — MIT.
